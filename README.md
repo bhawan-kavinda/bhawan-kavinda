@@ -53,13 +53,13 @@ Solo developer from Sri Lanka building web and mobile products.
 <table>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/bhawan-kavinda/portfolio"><b>portfolio</b></a><br/>
-    <sub>A tiny 16-bit village walk game built with HTML, CSS and JavaScript, shown as a portfolio piece.</sub><br/>
+    <a href="https://github.com/bhawan-kavinda/DWS"><b>DWS</b></a><br/>
+    <sub>DWS: The Rabbit Hole ✴️  [Down Wild Spirals — Your Fav. Rabbit Hole 🔑]</sub><br/>
     <sub>HTML &middot; 1 star</sub>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/bhawan-kavinda/DWS"><b>DWS</b></a><br/>
-    <sub>Dev With Spoon! 🦊</sub><br/>
+    <a href="https://github.com/bhawan-kavinda/portfolio"><b>portfolio</b></a><br/>
+    <sub>A tiny 16-bit village walk game built with HTML, CSS and JavaScript, shown as a portfolio piece.</sub><br/>
     <sub>HTML &middot; 1 star</sub>
   </td>
 </tr>
@@ -93,4 +93,4 @@ Solo developer from Sri Lanka building web and mobile products.
 
 ---
 
-<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-11-29 20:39 UTC.</sub></p>
+<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-11-30 08:36 UTC.</sub></p>
