@@ -20,7 +20,7 @@ Solo developer from Sri Lanka building web and mobile products.
 - Focused on scalable web apps, clean code, and modern design.
 - Goal: continuous learning and contributing to open source.
 
-**11** repositories (**8** public, **3** private). Most used: JavaScript, Python, HTML.
+**12** repositories (**8** public, **4** private). Most used: JavaScript, Python, HTML.
 
 ---
 
@@ -53,18 +53,6 @@ Solo developer from Sri Lanka building web and mobile products.
 <table>
 <tr>
   <td width="50%" valign="top">
-    <a href="https://github.com/bhawan-kavinda/DWS"><b>DWS</b></a><br/>
-    <sub>DWS: The Rabbit Hole ✴️  [Down Wild Spirals — Your Fav. Rabbit Hole 🔑]</sub><br/>
-    <sub>HTML &middot; 1 star</sub>
-  </td>
-  <td width="50%" valign="top">
-    <a href="https://github.com/bhawan-kavinda/portfolio"><b>portfolio</b></a><br/>
-    <sub>A tiny 16-bit village walk game built with HTML, CSS and JavaScript, shown as a portfolio piece.</sub><br/>
-    <sub>HTML &middot; 1 star</sub>
-  </td>
-</tr>
-<tr>
-  <td width="50%" valign="top">
     <a href="https://github.com/bhawan-kavinda/Web2APK-template"><b>Web2APK-template</b></a><br/>
     <sub>Web2APK template repo</sub><br/>
     <sub>HTML</sub>
@@ -93,4 +81,4 @@ Solo developer from Sri Lanka building web and mobile products.
 
 ---
 
-<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-11-30 08:36 UTC.</sub></p>
+<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-01 02:26 UTC.</sub></p>
