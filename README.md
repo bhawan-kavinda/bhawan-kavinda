@@ -20,7 +20,7 @@ Solo developer from Sri Lanka building web and mobile products.
 - Focused on scalable web apps, clean code, and modern design.
 - Goal: continuous learning and contributing to open source.
 
-**12** repositories (**8** public, **4** private). Most used: JavaScript, Python, HTML.
+**13** repositories (**8** public, **5** private). Most used: JavaScript, Python, HTML.
 
 ---
 
@@ -55,7 +55,7 @@ Solo developer from Sri Lanka building web and mobile products.
   <td width="50%" valign="top">
     <a href="https://github.com/bhawan-kavinda/Web2APK-template"><b>Web2APK-template</b></a><br/>
     <sub>Web2APK template repo</sub><br/>
-    <sub>HTML</sub>
+    <sub>HTML &middot; 1 star</sub>
   </td>
   <td width="50%"></td>
 </tr>
@@ -81,4 +81,4 @@ Solo developer from Sri Lanka building web and mobile products.
 
 ---
 
-<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-08 02:13 UTC.</sub></p>
+<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-08 23:36 UTC.</sub></p>
