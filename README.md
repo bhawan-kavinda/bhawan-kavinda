@@ -53,11 +53,15 @@ Solo developer from Sri Lanka building web and mobile products.
 <table>
 <tr>
   <td width="50%" valign="top">
+    <a href="https://github.com/bhawan-kavinda/Web2APK"><b>Web2APK</b></a><br/>
+    <sub>Turn any website or web project into an Android APK using GitHub Actions. No Android Studio, no local setup. Copy one folder and push.</sub><br/>
+    <sub>JavaScript &middot; 7 stars</sub>
+  </td>
+  <td width="50%" valign="top">
     <a href="https://github.com/bhawan-kavinda/Web2APK-template"><b>Web2APK-template</b></a><br/>
     <sub>Web2APK template repo</sub><br/>
     <sub>HTML &middot; 1 star</sub>
   </td>
-  <td width="50%"></td>
 </tr>
 </table>
 
@@ -81,4 +85,4 @@ Solo developer from Sri Lanka building web and mobile products.
 
 ---
 
-<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-10 03:16 UTC.</sub></p>
+<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-11 05:56 UTC.</sub></p>
