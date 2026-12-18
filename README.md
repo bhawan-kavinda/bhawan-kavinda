@@ -20,7 +20,7 @@ Solo developer from Sri Lanka building web and mobile products.
 - Focused on scalable web apps, clean code, and modern design.
 - Goal: continuous learning and contributing to open source.
 
-**10** repositories (**7** public, **3** private). Most used: JavaScript, Python, CSS.
+**12** repositories (**8** public, **4** private). Most used: JavaScript, Python, CSS.
 
 ---
 
@@ -63,6 +63,14 @@ Solo developer from Sri Lanka building web and mobile products.
     <sub>HTML &middot; 2 stars</sub>
   </td>
 </tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://github.com/bhawan-kavinda/BoxOffice_bot"><b>BoxOffice_bot</b></a><br/>
+    <sub>🎥 BoxOffice movie bot 📥</sub><br/>
+    <sub></sub>
+  </td>
+  <td width="50%"></td>
+</tr>
 </table>
 
 ---
@@ -85,4 +93,4 @@ Solo developer from Sri Lanka building web and mobile products.
 
 ---
 
-<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-18 05:32 UTC.</sub></p>
+<p align="center"><sub>Generated from repository data by GitHub Actions. Last updated 2026-12-18 17:44 UTC.</sub></p>
